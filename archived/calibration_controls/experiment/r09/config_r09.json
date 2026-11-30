@@ -1,0 +1,27 @@
+{
+  "ways": 5,
+  "groups_per_class": 4,
+  "views_per_group": 2,
+  "tasks": 64,
+  "support_pool_per_class": 12,
+  "queries_per_class": 48,
+  "visual_temperature": 20,
+  "text_temperature": 20,
+  "metadata_seed": 249191,
+  "panel_seed": 781091,
+  "bootstrap_seed": 628913,
+  "bootstrap_draws": 5000,
+  "domains": ["chest", "coco"],
+  "models": {"b32": "ViT-B/32", "l14": "ViT-L/14"},
+  "formal_classes": {
+    "chest": ["Atelectasis", "Effusion", "Infiltration", "Mass", "Nodule"],
+    "coco": ["person", "chair", "car", "cup", "bowl"]
+  },
+  "extra_powers": [0.125, 0.25, 0.5, 0.75],
+  "source_weight": 0.75,
+  "candidate_order": ["paired_residual", "fold_mixture"],
+  "min_gain_vs_v4": 0.005,
+  "noninferiority_margin": 0.005,
+  "relative_mae_gate": 0.10,
+  "gpu_job_seconds": 600
+}

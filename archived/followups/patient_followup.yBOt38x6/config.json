@@ -1,0 +1,31 @@
+{
+  "metadata_seed": 362259,
+  "panel_seed": 272951,
+  "ways": 5,
+  "groups_per_class": 4,
+  "views_per_group": 2,
+  "min_repeat_groups": 12,
+  "query_ladder": [
+    48,
+    40,
+    32,
+    24,
+    20
+  ],
+  "tasks": 64,
+  "text_temperature": 20,
+  "visual_temperature": 20,
+  "bootstrap_seed": 79319,
+  "bootstrap_draws": 5000,
+  "min_curve_relative_gain": 0.1,
+  "min_brier_gain": 0.005,
+  "min_excess_pp": 5,
+  "external_equivalence_pp": 1,
+  "strong_top1_pct": 50,
+  "strong_gain_pp": 5,
+  "models": [
+    "ViT-B/32",
+    "ViT-L/14"
+  ],
+  "cap_seconds_per_job": 1200
+}

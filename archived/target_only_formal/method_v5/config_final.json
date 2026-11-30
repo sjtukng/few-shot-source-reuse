@@ -1,0 +1,15 @@
+{
+  "method": "target_only_grouped_cv",
+  "model": "ViT-B/32",
+  "domain": "chest",
+  "bootstrap_seed": 917233,
+  "bootstrap_draws": 5000,
+  "min_brier_gain": 0.005,
+  "min_curve_relative_gain": 0.10,
+  "query_classes": ["Atelectasis", "Cardiomegaly", "Effusion", "Infiltration", "Mass"],
+  "support_patients": 60,
+  "query_patients": 240,
+  "tasks": 64,
+  "gpu_seconds": 1200,
+  "max_run_reservations": 7
+}

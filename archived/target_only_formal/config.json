@@ -1,0 +1,28 @@
+{
+  "metadata_seed": 423481,
+  "panel_seed": 814283,
+  "bootstrap_seed": 746133,
+  "ways": 5,
+  "groups_per_class": 4,
+  "views_per_group": 2,
+  "pool_groups_per_class": 12,
+  "queries_per_class": 48,
+  "tasks": 64,
+  "text_temperature": 20,
+  "visual_temperature": 20,
+  "bootstrap_draws": 5000,
+  "strong_top1_pct": 50,
+  "strong_gain_pp": 5,
+  "min_curve_relative_gain": 0.10,
+  "min_brier_gain": 0.005,
+  "min_excess_pp": 5,
+  "external_equivalence_pp": 1,
+  "temperature_powers": [0.25, 0.5, 0.75, 1, 1.25, 1.5, 2, 3, 4, 8, 12],
+  "candidate_order": ["mimic", "padchest", "biovil"],
+  "display_names": {
+    "mimic": "TorchXRayVision MIMIC-NegBio DenseNet121 visual",
+    "padchest": "TorchXRayVision PadChest DenseNet121 visual",
+    "biovil": "BioViL-T single-image visual"
+  },
+  "cap_seconds_per_job": 1200
+}

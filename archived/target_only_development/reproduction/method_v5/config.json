@@ -1,0 +1,20 @@
+{
+  "method": "support_reliability_adaptive_risk_mixture",
+  "model": "ViT-B/32",
+  "domain": "chest",
+  "stage_order": ["target_fit", "test"],
+  "baseline_local_weight": 0.25,
+  "local_weight_minimum": 0.25,
+  "anchor_powers": [1, 2, 4, 8, 12],
+  "zero_tolerance": 1e-12,
+  "bootstrap_seed": 917233,
+  "bootstrap_draws": 5000,
+  "min_brier_gain": 0.005,
+  "min_curve_relative_gain": 0.10,
+  "query_classes": ["Atelectasis", "Cardiomegaly", "Effusion", "Infiltration", "Mass"],
+  "support_patients": 60,
+  "query_patients": 240,
+  "tasks": 64,
+  "gpu_seconds": 1200,
+  "max_run_reservations": 7
+}

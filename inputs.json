@@ -1,0 +1,72 @@
+{
+  "ChestX initial / ViT-B/32": {
+    "file": "scores/original_b32_01.npz",
+    "sha256": "8f8a0d056e1390f195995576030def6b21089da87535250b362ae7613068779c",
+    "manifest_sha": "0127e425c76832be02a269f21ba6b7cac9464a51c5e7c68fe5b67fadd6b3e961",
+    "domain": "chest",
+    "archived_packet_excess_pp": 18.33984375
+  },
+  "ChestX initial / RN50": {
+    "file": "scores/original_rn50_01.npz",
+    "sha256": "8d0f2773c4a37cf402c5ebd5b54990f1c0a0d3fca21cb0041ab6e962e5336fa2",
+    "manifest_sha": "0127e425c76832be02a269f21ba6b7cac9464a51c5e7c68fe5b67fadd6b3e961",
+    "domain": "chest",
+    "archived_packet_excess_pp": 21.285807291666668
+  },
+  "HAM10000 / ViT-B/32": {
+    "file": "scores/original_b32_01.npz",
+    "sha256": "8f8a0d056e1390f195995576030def6b21089da87535250b362ae7613068779c",
+    "manifest_sha": "0127e425c76832be02a269f21ba6b7cac9464a51c5e7c68fe5b67fadd6b3e961",
+    "domain": "derm",
+    "archived_packet_excess_pp": 32.376302083333336
+  },
+  "HAM10000 / RN50": {
+    "file": "scores/original_rn50_01.npz",
+    "sha256": "8d0f2773c4a37cf402c5ebd5b54990f1c0a0d3fca21cb0041ab6e962e5336fa2",
+    "manifest_sha": "0127e425c76832be02a269f21ba6b7cac9464a51c5e7c68fe5b67fadd6b3e961",
+    "domain": "derm",
+    "archived_packet_excess_pp": 30.829264322916668
+  },
+  "ChestX repeat / ViT-B/32": {
+    "file": "scores/replication_b32.npz",
+    "sha256": "d54152a9914efab4fe8ec9b0099abd5ebf7a813a819b828b676040d7c52c0511",
+    "manifest_sha": "4f221a35659273153c483358d3f1565c1cf9760caa97620b5bef7eb3ee16e3c7",
+    "domain": "chest",
+    "archived_packet_excess_pp": 20.118001302083332
+  },
+  "ChestX repeat / ViT-L/14": {
+    "file": "scores/replication_l14.npz",
+    "sha256": "bc35df2d73d44a58fba5fcb4c393d44a45fc47f458a37ee5c53f2f6ec4056330",
+    "manifest_sha": "4f221a35659273153c483358d3f1565c1cf9760caa97620b5bef7eb3ee16e3c7",
+    "domain": "chest",
+    "archived_packet_excess_pp": 23.656412760416668
+  },
+  "COCO / ViT-B/32": {
+    "file": "scores/coco_b32.npz",
+    "sha256": "17f8cd36f265a71a7e8ad3c003ef6c0fa2d9bd8816efb0b01fab03b8bd6e3789",
+    "manifest_sha": "f125b765095f3a699bcd0978c6ed365825caececc772dd18b0e2647c8e8573e0",
+    "domain": "coco",
+    "archived_packet_excess_pp": 25.21728515625
+  },
+  "COCO / ViT-L/14": {
+    "file": "scores/coco_l14.npz",
+    "sha256": "0bbe3f4818eb961cd4f01446608211ec69e4ac2fa7370d8ab80c64c6e8ea7f38",
+    "manifest_sha": "f125b765095f3a699bcd0978c6ed365825caececc772dd18b0e2647c8e8573e0",
+    "domain": "coco",
+    "archived_packet_excess_pp": 28.345540364583332
+  },
+  "ChestX encoder check / ViT-B/32": {
+    "file": "scores/biomed_b32.npz",
+    "sha256": "9fbbb32bd50f9843cbda702d1b8ed3c9784ba01048532e75a27e36194c58c056",
+    "manifest_sha": "ae85568f8128b00f3bfc9cb85ccf30c5d4cfd88be21b21db73059743e8f2eea4",
+    "domain": "chest",
+    "archived_packet_excess_pp": 23.362630208333332
+  },
+  "ChestX encoder check / BiomedCLIP visual": {
+    "file": "scores/biomed_biomed.npz",
+    "sha256": "dd059b92bb25ae2314cb50d29571dbb514f574f4558a8262d75c16e033266cdd",
+    "manifest_sha": "ae85568f8128b00f3bfc9cb85ccf30c5d4cfd88be21b21db73059743e8f2eea4",
+    "domain": "chest",
+    "archived_packet_excess_pp": 31.204427083333332
+  }
+}

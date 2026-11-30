@@ -1,0 +1,19 @@
+{
+  "metadata_seed": 1069817,
+  "panel_seed": 93479,
+  "ways": 5,
+  "groups_per_class": 4,
+  "views_per_group": 2,
+  "min_repeat_groups": 12,
+  "query_ladder": [48, 40, 32, 24, 20],
+  "tasks": 64,
+  "text_temperature": 20,
+  "visual_temperature": 20,
+  "bootstrap_seed": 48589,
+  "bootstrap_draws": 5000,
+  "min_curve_relative_gain": 0.10,
+  "min_brier_gain": 0.005,
+  "max_accuracy_loss_pp": 1.0,
+  "models": ["ViT-B/32", "RN50"],
+  "cap_seconds_per_job": 1200
+}
